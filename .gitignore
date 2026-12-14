@@ -1,0 +1,14 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+data/MNIST/raw/*-ubyte
